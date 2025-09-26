@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "weather-rn",
+    "slug": "weather-rn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/weather-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "天气应用需要访问您的位置信息以获取当前位置的天气"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.szzzp.weatherrn",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bc64d1d9-4403-4c03-88df-8e6728d127c6"
+      }
+    }
+  }
+}
